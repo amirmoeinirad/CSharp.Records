@@ -1,6 +1,7 @@
 ﻿
 // Amir Moeini Rad
 // September 2025
+// Help from ChatGPT
 
 // Main Concept: Records in C#
 
